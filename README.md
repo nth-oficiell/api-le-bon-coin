@@ -1,4 +1,4 @@
-[![build](https://github.com/thomasync/leboncoin-api-search/actions/workflows/build.yml/badge.svg)](https://github.com/thomasync/leboncoin-api-search/actions/workflows/build.yml)
+[![build](https://github.com/nth-oficiell/leboncoin-api-search/actions/workflows/build.yml/badge.svg)](https://github.com/thomasync/leboncoin-api-search/actions/workflows/build.yml)
 [![npm version](https://badge.fury.io/js/leboncoin-api-search.svg)](https://badge.fury.io/js/leboncoin-api-search)
 <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" height="20" />
 <img src="https://img.shields.io/badge/Bun-%23000000.svg?style=for-the-badge&logo=bun&logoColor=white" height="20" />
@@ -29,7 +29,7 @@ bun add leboncoin-api-search
 OU
 
 ```bash
-git clone https://github.com/nth_oficiell/leboncoin-api-search.git
+git clone https://github.com/nth-oficiell/leboncoin-api-search.git
 cd leboncoin-api-search
 # npm install
 bun install
